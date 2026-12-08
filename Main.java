@@ -3,7 +3,7 @@ import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 
-public class main {
+public class Main {
     static boolean inCode = false;
     static String listType = "";
     static String paragraph = "";
